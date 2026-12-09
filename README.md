@@ -25,11 +25,11 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 
 📂 My Projects
 
-Project| Technologies
-E-commerce Data Warehousing| SQL, MySQL
-Manufacturing Data Analysis| Python, Pandas
-Sales Dashboard| Power BI
-House Price Prediction| Python, Machine Learning
+Project  | Technologies
+E-commerce Data Warehousing  | SQL, MySQL
+Manufacturing Data Analysis  | Python, Pandas
+Sales Dashboard  | Power BI
+House Price Prediction  | Python, Machine Learning
 
 📚 Currently Learning
 
@@ -40,7 +40,7 @@ House Price Prediction| Python, Machine Learning
 
 🤝 Let's Connect
 
-- GitHub: https://github.com/guruprasath-s
+- GitHub: https://github.com/guruprasath-us
 - LinkedIn: Add your LinkedIn URL
 
 ---
