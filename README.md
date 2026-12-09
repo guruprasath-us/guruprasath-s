@@ -25,11 +25,21 @@ Welcome to my GitHub! I'm passionate about transforming raw data into meaningful
 
 📂 My Projects
 
-Project  | Technologies
-E-commerce Data Warehousing  | SQL, MySQL
-Manufacturing Data Analysis  | Python, Pandas
-Sales Dashboard  | Power BI
-House Price Prediction  | Python, Machine Learning
+1. E-commerce Data Warehousing
+- SQL, MySQL
+- Data warehouse design and Star Schema.
+
+2. Manufacturing Data Analysis
+- Python, Pandas, Matplotlib
+- Data cleaning, EDA and visualization.
+
+3. Sales Dashboard
+- Power BI
+- Business insights and sales visualization.
+
+4. House Price Prediction
+- Python, Scikit-learn
+- Machine Learning regression model.
 
 📚 Currently Learning
 
